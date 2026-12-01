@@ -30,7 +30,7 @@ const PATH = routes.customSoftware;
 export const metadata = pageMetadata({
   title: "AI Chatbot for Aesthetic Clinics & Custom Software | Zyverra",
   description:
-    "An AI chatbot for aesthetic clinics that answers treatment questions and captures enquiries 24/7, plus custom CRMs and SaaS. Try our live AI agent.",
+    "An AI chatbot for UK aesthetic clinics that answers treatment questions and captures enquiries 24/7, plus custom CRMs and SaaS. Try our live AI agent.",
   path: PATH,
 });
 

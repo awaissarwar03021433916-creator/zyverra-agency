@@ -4,9 +4,9 @@ import { LINK, POST, SRC, cite } from "../sources";
 export const aiOverviewsPost: BlogPost = {
   slug: "google-ai-overviews-aesthetic-clinics",
   title: "Google AI Overviews and aesthetics clinics: what changes in 2026",
-  seoTitle: "Google AI Overviews for Aesthetic Clinics (2026) | Zyverra",
+  seoTitle: "Google AI Overviews for UK Aesthetic Clinics (2026)",
   metaDescription:
-    "What Google AI Overviews mean for aesthetic clinics in 2026: how they choose sources, what changes for clinic websites, and a practical response plan.",
+    "What Google AI Overviews mean for UK aesthetic clinics in 2026: how they choose sources, what changes for clinic websites, and a practical response plan.",
   excerpt:
     "What Google's AI Overviews and AI Mode mean for aesthetics clinics, what Google says about appearing in them, and what to do next.",
   date: "2026-11-11",

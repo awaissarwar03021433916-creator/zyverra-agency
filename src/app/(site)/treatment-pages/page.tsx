@@ -6,9 +6,9 @@ import { routes } from "@/config/site";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Treatment Pages That Rank for Aesthetic Clinics | Zyverra",
+  title: "Treatment Pages That Rank for UK Aesthetic Clinics | Zyverra",
   description:
-    "How we build aesthetic treatment pages that rank on Google and convert: answer-first structure, prices, FAQs and schema. 8 examples. Read and ask us.",
+    "How we build aesthetic treatment pages that rank on Google UK and convert: answer-first structure, prices, FAQs and schema. 8 examples. Read and ask us.",
   path: routes.treatmentPages,
 });
 

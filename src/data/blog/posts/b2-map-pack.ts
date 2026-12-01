@@ -4,9 +4,9 @@ import { LINK, POST, SRC, cite } from "../sources";
 export const mapPackPost: BlogPost = {
   slug: "google-map-pack-aesthetic-clinic",
   title: "How to rank in the Google Map Pack as an aesthetics clinic",
-  seoTitle: "Google Maps Ranking for Aesthetic Clinics | Zyverra",
+  seoTitle: "Google Maps Ranking for UK Aesthetic Clinics | Zyverra",
   metaDescription:
-    "How to rank an aesthetic clinic in Google Maps and the local Map Pack: relevance, distance and prominence explained, with a 10-step action list. Read it.",
+    "How to rank a UK aesthetic clinic in Google Maps and the local Map Pack: relevance, distance and prominence explained, with a 10-step action list.",
   excerpt:
     "What decides which clinics appear in Google's local Map Pack, and the practical steps that improve your chances, within Google's rules.",
   date: "2026-11-11",

@@ -27,9 +27,9 @@ import { pageMetadata } from "@/lib/seo";
 const PATH = routes.adminDashboard;
 
 export const metadata = pageMetadata({
-  title: "Clinic Website You Can Update Yourself | Zyverra Labs",
+  title: "Clinic Website You Can Update Yourself (UK) | Zyverra",
   description:
-    "A clinic website you can update yourself: edit treatments, prices, photos and blogs in our admin dashboard. Included in Option A, £400. See it in action.",
+    "A UK clinic website you can update yourself: edit treatments, prices, photos and blogs in our admin dashboard. Included in Option A, £400. See it live.",
   path: PATH,
 });
 

@@ -13,7 +13,7 @@ import { pageMetadata } from "@/lib/seo";
 
 const PATH = routes.contact;
 const DESCRIPTION =
-  "Message us on WhatsApp, email hello@zyverralabs.com or book a free 30-minute call about your clinic website, SEO, ads or AI search.";
+  "WhatsApp, email hello@zyverralabs.com or book a free 30-minute call about your UK clinic's website, SEO, ads or AI search. Replies 6am–8pm UK time.";
 
 export const metadata = pageMetadata({
   title: "Contact Zyverra Labs | WhatsApp, Email or Book a Call",

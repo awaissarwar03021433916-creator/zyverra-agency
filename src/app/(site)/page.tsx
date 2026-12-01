@@ -29,9 +29,9 @@ import { testimonials } from "@/data/testimonials";
 import { siteOrigin, testimonialReviewsSchema } from "@/lib/schema";
 
 export const metadata = pageMetadata({
-  title: "Aesthetic Clinic Website Design UK | Zyverra Labs",
+  title: "Aesthetic Clinic Website Design UK | From £300 | Zyverra",
   description:
-    "Aesthetic clinic website design UK: websites for aesthetics clinics you can update yourself, plus SEO and ads. From £300, live in 7–10 days. Get a quote.",
+    "Aesthetic clinic website design UK: a site you can update yourself, plus local SEO and Meta ads. From £300, live in 7–10 days, pay 50/50. Free quote.",
   path: "/",
 });
 

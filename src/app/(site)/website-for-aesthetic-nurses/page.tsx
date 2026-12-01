@@ -3,9 +3,9 @@ import { nurseWebsitesPage as content } from "@/data/landing";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Website for Aesthetic Nurses & Practitioners | Zyverra",
+  title: "Website for Aesthetic Nurses & Practitioners UK | Zyverra",
   description:
-    "A website for aesthetic nurses and nurse prescribers: treatments, prices, booking and a dashboard to update it. From £300, live in 7–10 days. Get a quote.",
+    "A website for UK aesthetic nurses and nurse prescribers: treatments, prices, booking and a dashboard to update it. From £300, live in 7–10 days.",
   path: content.path,
 });
 

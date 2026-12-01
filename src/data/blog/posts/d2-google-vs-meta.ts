@@ -4,9 +4,9 @@ import { LINK, POST, SRC, cite } from "../sources";
 export const googleVsMetaPost: BlogPost = {
   slug: "google-ads-vs-meta-ads-clinics",
   title: "Google Ads vs Meta ads for aesthetics clinics: which first?",
-  seoTitle: "Google Ads vs Facebook Ads for Clinics | Zyverra",
+  seoTitle: "Google Ads vs Facebook Ads for UK Clinics | Zyverra",
   metaDescription:
-    "Google Ads vs Facebook ads for clinics: how search and social ads differ, the policies for each, and how to choose which to run first. Read the guide.",
+    "Google Ads vs Facebook ads for UK clinics: how search and social ads differ, the policies for each, and how to choose which to run first. Read the guide.",
   excerpt:
     "How Google Ads and Meta ads differ for aesthetics clinics, the rules for each, and a simple way to decide which to start with.",
   date: "2026-11-11",

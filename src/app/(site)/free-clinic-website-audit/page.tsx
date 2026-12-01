@@ -11,9 +11,9 @@ import { pageMetadata } from "@/lib/seo";
 const PATH = routes.freeAudit;
 
 export const metadata = pageMetadata({
-  title: "Free Clinic Website Audit | Zyverra Labs",
+  title: "Free Clinic Website Audit for UK Clinics | Zyverra Labs",
   description:
-    "Get a free clinic website audit: speed, Google visibility, treatment pages, booking and ASA wording, reviewed for your clinic. Request yours in 1 minute.",
+    "Get a free clinic website audit for your UK clinic: speed, Google visibility, treatment pages, booking and ASA wording. Request yours in 1 minute.",
   path: PATH,
 });
 

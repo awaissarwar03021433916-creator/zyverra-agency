@@ -6,7 +6,7 @@ export const leavingNhsPost: BlogPost = {
   title: "Leaving the NHS to start an aesthetics business: what you need online",
   seoTitle: "Leaving the NHS for Aesthetics: What You Need Online",
   metaDescription:
-    "Leaving the NHS to start an aesthetics business? What you need online to get clients: website, Google profile, Instagram, booking and a launch checklist.",
+    "Leaving the NHS to start a UK aesthetics business? What you need online to get clients: website, Google profile, Instagram, booking and a checklist.",
   excerpt:
     "The online set-up a nurse, doctor or dentist needs when leaving the NHS for aesthetics: website, Google profile, Instagram, booking, and a launch checklist.",
   date: "2026-11-12",

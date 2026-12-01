@@ -6,7 +6,7 @@ export const freshaVsWebsitePost: BlogPost = {
   title: "Fresha, Treatwell or your own website: where should clients book?",
   seoTitle: "Fresha vs Own Website: Where Clients Should Book | Zyverra",
   metaDescription:
-    "Fresha vs own website: compare marketplace booking with booking through your own clinic site on fees, ownership and branding, and how to combine both.",
+    "Fresha vs own website for UK clinics: marketplace booking vs booking through your own site on fees, ownership and branding, and how to combine both.",
   excerpt:
     "How booking marketplaces like Fresha and Treatwell compare with your own website, and how most clinics get the best of both.",
   date: "2026-11-11",

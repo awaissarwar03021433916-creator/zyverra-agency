@@ -4,9 +4,9 @@ import { LINK, POST, SRC, cite } from "../sources";
 export const nurseWebsitePost: BlogPost = {
   slug: "aesthetic-nurse-website-starting-out",
   title: "Website for an aesthetic nurse: what you need when you're starting out",
-  seoTitle: "Aesthetic Nurse Website: What You Need to Start | Zyverra",
+  seoTitle: "Aesthetic Nurse Website UK: What You Need to Start | Zyverra",
   metaDescription:
-    "Starting out as an aesthetic nurse? What your first website needs: pages, registration details, booking, compliance and budget, in a simple launch plan.",
+    "Starting out as an aesthetic nurse in the UK? What your first website needs: pages, registration details, booking, compliance and budget, in a launch plan.",
   excerpt:
     "A practical launch plan for an aesthetic nurse's first website: the pages you need, what to leave until later and how to stay within the rules.",
   date: "2026-11-11",

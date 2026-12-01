@@ -6,7 +6,7 @@ export const enquiryConversionPost: BlogPost = {
   title: "How to turn more clinic enquiries into booked consultations",
   seoTitle: "Clinic Enquiry Conversion: Book More Consultations | Zyverra",
   metaDescription:
-    "Clinic enquiry conversion, step by step: reply fast, answer the real question, make booking easy and follow up kindly. Includes reply templates to adapt.",
+    "Clinic enquiry conversion for UK clinics, step by step: reply fast, answer the real question, make booking easy and follow up kindly. Templates included.",
   excerpt:
     "A practical system for turning website, WhatsApp and social enquiries into booked consultations, with reply templates you can adapt.",
   date: "2026-11-11",

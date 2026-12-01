@@ -4,9 +4,9 @@ import { LINK, POST, SRC, cite } from "../sources";
 export const websiteBuilderPost: BlogPost = {
   slug: "wix-squarespace-or-custom-clinic-website",
   title: "Wix, Squarespace or custom: which is best for a UK aesthetics clinic?",
-  seoTitle: "Best Website Builder for an Aesthetics Clinic? | Zyverra",
+  seoTitle: "Best Website Builder for an Aesthetics Clinic? UK Guide",
   metaDescription:
-    "Wix, Squarespace or a custom website: the best website builder for an aesthetics clinic depends on cost, editing, speed and SEO. Compare them side by side.",
+    "Wix, Squarespace or custom? The best website builder for an aesthetics clinic in the UK depends on cost, editing, speed and SEO. Compared side by side.",
   excerpt:
     "An honest comparison of Wix, Squarespace and a custom clinic website on cost, editing, speed, SEO and compliance, with a simple way to decide.",
   date: "2026-11-11",

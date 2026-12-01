@@ -4,9 +4,9 @@ import { LINK, POST, SRC, cite } from "../sources";
 export const notGettingBookingsPost: BlogPost = {
   slug: "clinic-website-not-getting-bookings",
   title: "Why your clinic website isn't getting bookings (and how to fix it)",
-  seoTitle: "Clinic Website Not Getting Bookings? 9 Fixes | Zyverra",
+  seoTitle: "Clinic Website Not Getting Bookings? 9 Fixes (UK) | Zyverra",
   metaDescription:
-    "Clinic website not getting bookings? Find the nine most common causes, from slow mobile pages to hidden prices, and fix them in order. Get a free audit.",
+    "Clinic website not getting bookings? The nine most common causes for UK clinics, from slow mobile pages to hidden prices, fixed in order. Free audit.",
   excerpt:
     "The nine most common reasons a clinic website gets visits but not bookings, how to spot each one, and the order to fix them in.",
   date: "2026-11-11",

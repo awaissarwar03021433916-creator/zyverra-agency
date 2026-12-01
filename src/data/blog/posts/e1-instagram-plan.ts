@@ -4,9 +4,9 @@ import { LINK, POST, SRC, cite } from "../sources";
 export const instagramPlanPost: BlogPost = {
   slug: "instagram-content-plan-aesthetic-clinic",
   title: "Instagram marketing for aesthetic clinics: a 30-day content plan",
-  seoTitle: "Instagram Content Plan for Aesthetic Clinics | Zyverra",
+  seoTitle: "Instagram Content Plan for UK Aesthetic Clinics | Zyverra",
   metaDescription:
-    "A 30-day Instagram content plan for aesthetic clinics: post types, a weekly rhythm, captions and compliance checks, ready to copy into your calendar.",
+    "A 30-day Instagram content plan for UK aesthetic clinics: post types, a weekly rhythm, captions and ASA checks, ready to copy into your calendar.",
   excerpt:
     "A ready-to-use 30-day Instagram plan for UK aesthetics clinics, with weekly themes, post ideas and the compliance checks to run before you post.",
   date: "2026-11-11",

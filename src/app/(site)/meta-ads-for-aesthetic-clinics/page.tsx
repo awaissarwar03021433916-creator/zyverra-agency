@@ -25,9 +25,9 @@ import { pageMetadata } from "@/lib/seo";
 const PATH = routes.metaAds;
 
 export const metadata = pageMetadata({
-  title: "Facebook & Instagram Ads for Aesthetic Clinics | Zyverra",
+  title: "Facebook & Instagram Ads for UK Aesthetic Clinics | Zyverra",
   description:
-    "Facebook and Instagram ads for aesthetic clinics: consultation-led Meta campaigns within ASA rules. Management from £350/month. Plan your campaign.",
+    "Facebook and Instagram ads for UK aesthetic clinics: consultation-led Meta campaigns within ASA rules. Management from £350/month. Plan your campaign.",
   path: PATH,
 });
 

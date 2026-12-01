@@ -26,9 +26,9 @@ import { pageMetadata } from "@/lib/seo";
 const PATH = routes.seoAiSearch;
 
 export const metadata = pageMetadata({
-  title: "SEO for Aesthetic Clinics & AI Search Visibility | Zyverra",
+  title: "SEO for Aesthetic Clinics UK & AI Search Visibility",
   description:
-    "SEO for aesthetic clinics: local SEO, Google Business Profile and AI search visibility for ChatGPT and Google. From £300/month. Book a free audit.",
+    "SEO for aesthetic clinics in the UK: local SEO, Google Business Profile and AI search visibility for ChatGPT and Google. From £300/month. Free audit.",
   path: PATH,
 });
 

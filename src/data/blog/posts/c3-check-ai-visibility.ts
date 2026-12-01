@@ -6,7 +6,7 @@ export const checkAiVisibilityPost: BlogPost = {
   title: "How to check if AI assistants mention your clinic (free method)",
   seoTitle: "Check If ChatGPT Mentions Your Clinic: Free Method",
   metaDescription:
-    "A free, repeatable way to check whether ChatGPT, Gemini, Perplexity and Google AI Overviews mention your aesthetics clinic, and what to fix if they don't.",
+    "A free, repeatable way to check whether ChatGPT, Gemini, Perplexity and Google AI Overviews mention your UK aesthetics clinic, and what to fix if not.",
   excerpt:
     "A free monthly method for checking whether ChatGPT, Gemini, Perplexity and Google's AI Overviews mention your clinic, with a prompt list, a tracking table and fixes.",
   date: "2026-11-12",

@@ -25,9 +25,9 @@ import { pageMetadata } from "@/lib/seo";
 const PATH = routes.socialReels;
 
 export const metadata = pageMetadata({
-  title: "Social Media Management for Aesthetic Clinics | Zyverra",
+  title: "Social Media Management for UK Aesthetic Clinics | Zyverra",
   description:
-    "Social media management for aesthetic clinics: Instagram reels, posts and calendars written within ASA rules. From £300/month. Start this month.",
+    "Social media management for UK aesthetic clinics: Instagram reels, posts and calendars written within ASA rules. From £300/month. Start this month.",
   path: PATH,
 });
 

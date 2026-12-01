@@ -8,7 +8,7 @@ import { siteOrigin } from "@/lib/schema";
 
 // Section G2. Every public, indexable page — no redirects, admin, or 404s.
 // Dates are fixed content dates (not "now"), so lastModified stays meaningful.
-const SITE_UPDATED = new Date("2026-11-11");
+const SITE_UPDATED = new Date("2026-12-01");
 
 // Existing static software case studies, served at clean /case-studies/<slug>.
 const SOFTWARE_CASE_STUDIES = [

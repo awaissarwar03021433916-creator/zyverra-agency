@@ -4,9 +4,9 @@ import { LINK, POST, SRC, cite } from "../sources";
 export const designExamplesPost: BlogPost = {
   slug: "aesthetic-clinic-website-design-examples",
   title: "Aesthetic clinic website design: 12 examples and what makes them work",
-  seoTitle: "Aesthetic Clinic Website Design: 12 Examples | Zyverra",
+  seoTitle: "Aesthetic Clinic Website Design: 12 Examples (UK) | Zyverra",
   metaDescription:
-    "Aesthetic clinic website design ideas: 12 real examples and proven patterns, with what makes each one work and how to use it on your own site. Read now.",
+    "Aesthetic clinic website design ideas for UK clinics: 12 real examples and proven patterns, with what makes each one work and how to use it. Read now.",
   excerpt:
     "Three live clinic websites we built and nine proven design patterns, with what each does well and how to apply it to your clinic.",
   date: "2026-11-11",

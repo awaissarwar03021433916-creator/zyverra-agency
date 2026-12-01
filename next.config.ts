@@ -119,6 +119,9 @@ const nextConfig: NextConfig = {
             value: "camera=(), microphone=(), geolocation=(), browsing-topics=(), payment=(), usb=()",
           },
           { key: "X-DNS-Prefetch-Control", value: "off" },
+          // Audience is UK English. Bing (which also feeds ChatGPT search)
+          // reads this as a language/region signal alongside hreflang en-GB.
+          { key: "Content-Language", value: "en-GB" },
         ],
       },
     ];

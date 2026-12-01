@@ -6,7 +6,7 @@ export const instagramProfilePost: BlogPost = {
   title: "Instagram profile checklist for aesthetic clinics: bio to bookings",
   seoTitle: "Instagram Bio & Profile Checklist for Clinics | Zyverra",
   metaDescription:
-    "A checklist for your aesthetic clinic's Instagram profile: name, bio, booking link, highlights, grid and DMs, set up to turn profile visits into bookings.",
+    "A checklist for your UK aesthetic clinic's Instagram profile: name, bio, booking link, highlights, grid and DMs, set up to turn visits into bookings.",
   excerpt:
     "Set up your clinic's Instagram profile so visitors become bookings: name field, bio wording, booking link, highlights, pinned posts, DMs and compliance.",
   date: "2026-11-12",

@@ -37,9 +37,9 @@ export const clinicTypes: ClinicType[] = [
     emoji: "sparkles",
     short: "Multi-treatment clinics that need every treatment found and booked.",
     mainKeyword: "aesthetics clinic marketing",
-    title: "Aesthetics Clinic Marketing & Websites | Zyverra Labs",
+    title: "Aesthetics Clinic Marketing & Websites UK | Zyverra Labs",
     description:
-      "Aesthetics clinic marketing that fills your diary: a website you can edit, local SEO and Meta ads. Websites from £300, live in 7–10 days. Get a quote.",
+      "Aesthetics clinic marketing for UK clinics: a website you can edit, local SEO and Meta ads to fill your diary. Websites from £300, live in 7–10 days.",
     content: {
       path: path("aesthetics-clinics"),
       breadcrumbs: crumbs("aesthetics-clinics", "Aesthetics Clinics"),
@@ -409,9 +409,9 @@ export const clinicTypes: ClinicType[] = [
     emoji: "lipstick",
     short: "Small, booking-led studios that need to look established.",
     mainKeyword: "lash and brow studio website",
-    title: "Lash and Brow Studio Website Design | Zyverra Labs",
+    title: "Lash and Brow Studio Website Design UK | Zyverra Labs",
     description:
-      "A lash and brow studio website that looks established and gets bookings: services, prices, gallery and booking. From £300, live in 7–10 days. Ask us.",
+      "A lash and brow studio website for UK studios that looks established and gets bookings: services, prices and gallery. From £300, live in 7–10 days.",
     content: {
       path: path("lash-and-brow-studios"),
       breadcrumbs: crumbs("lash-and-brow-studios", "Lash & Brow Studios"),

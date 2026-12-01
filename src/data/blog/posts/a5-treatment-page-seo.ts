@@ -4,9 +4,9 @@ import { LINK, POST, SRC, cite } from "../sources";
 export const treatmentPageSeoPost: BlogPost = {
   slug: "aesthetic-treatment-page-seo",
   title: "How to write treatment pages that rank and convert",
-  seoTitle: "Aesthetic Treatment Page SEO: Rank and Convert | Zyverra",
+  seoTitle: "Aesthetic Treatment Page SEO (UK): Rank & Convert | Zyverra",
   metaDescription:
-    "Aesthetic treatment page SEO, step by step: the answer-first structure, titles, prices, FAQs and schema that help treatment pages rank and get booked.",
+    "Aesthetic treatment page SEO for UK clinics, step by step: the answer-first structure, titles, prices, FAQs and schema that help pages rank and get booked.",
   excerpt:
     "A step-by-step method for writing aesthetic treatment pages that rank on Google, get quoted by AI assistants and turn visitors into bookings.",
   date: "2026-11-11",

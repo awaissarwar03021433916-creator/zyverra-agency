@@ -6,7 +6,7 @@ export const gbpGuidePost: BlogPost = {
   title: "Google Business Profile for aesthetic clinics: step-by-step (2026)",
   seoTitle: "Google Business Profile Setup for Clinics (2026) | Zyverra",
   metaDescription:
-    "Google Business Profile setup for an aesthetic clinic, step by step: categories, services, photos, posts and reviews, within Google's rules. Start now.",
+    "Google Business Profile setup for a UK aesthetic clinic, step by step: categories, services, photos, posts and reviews, within Google's rules. Start now.",
   excerpt:
     "A step-by-step guide to setting up and optimising a Google Business Profile for a UK aesthetics clinic, within Google's guidelines.",
   date: "2026-11-11",
