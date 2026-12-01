@@ -54,17 +54,19 @@ function Card({ t }: { t: Testimonial }) {
 
 export function Testimonials({ items }: { items: Testimonial[] }) {
   return (
-    <Section id="testimonials" tone="tint">
+    <Section id="testimonials" tone="blue" className="mt-12 md:mt-16">
       <SectionHeading
         eyebrow="Testimonials"
         title="What our clients say"
         description="Real words from real UK clinics we've worked with."
+        onDark
       />
       <TestimonialDeck
         cards={items.map((t) => (
           <Card key={t.id} t={t} />
         ))}
         labels={items.map((t) => t.name)}
+        onDark
       />
     </Section>
   );

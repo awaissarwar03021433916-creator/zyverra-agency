@@ -280,7 +280,7 @@ export default function HomePage() {
         <CardGrid items={AUDIENCE} columns={3} />
       </Section>
 
-      <Section id="ai-search" tone="tint">
+      <Section id="ai-search" tone="blue">
         <div className="grid gap-6 lg:grid-cols-2">
           <Reveal className="h-full">
             <div className="h-full rounded-3xl border border-border bg-card p-8 shadow-xs">
@@ -355,7 +355,7 @@ export default function HomePage() {
         </Link>
       </div>
 
-      <CtaBand title="Tell us about your clinic" />
+      <CtaBand title="Tell us about your clinic" fullBleed />
     </PageShell>
   );
 }

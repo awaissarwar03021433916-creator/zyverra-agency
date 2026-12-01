@@ -152,9 +152,8 @@ export default function Navbar() {
             <Image
               src="/zyverra-mark.png"
               alt=""
-              width={256}
-              height={219}
-              sizes="52px"
+              width={52}
+              height={44}
               loading="eager"
               className="h-10 w-auto transition-transform duration-200 group-hover:scale-105 sm:h-11"
             />

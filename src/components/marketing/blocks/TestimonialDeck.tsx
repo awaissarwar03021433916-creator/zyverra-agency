@@ -16,7 +16,16 @@ const EXIT_MS = 600;
 // (crawlers see every review); the deck is only CSS transforms on the same
 // elements, so there is no layout shift. Auto-rotation pauses when the deck is
 // off screen, the tab is hidden, the user interacts, or prefers-reduced-motion.
-export function TestimonialDeck({ cards, labels }: { cards: ReactNode[]; labels: string[] }) {
+export function TestimonialDeck({
+  cards,
+  labels,
+  onDark = false,
+}: {
+  cards: ReactNode[];
+  labels: string[];
+  /** Section has the deep-blue background: light dots and controls. */
+  onDark?: boolean;
+}) {
   const n = cards.length;
   const [active, setActive] = useState(0);
   const [leaving, setLeaving] = useState<number | null>(null);
@@ -147,7 +156,13 @@ export function TestimonialDeck({ cards, labels }: { cards: ReactNode[]; labels:
               <span
                 aria-hidden
                 className={`block h-2 rounded-full transition-all duration-300 ${
-                  i === active ? "w-6 bg-primary" : "w-2 bg-foreground/25"
+                  i === active
+                    ? onDark
+                      ? "w-6 bg-white"
+                      : "w-6 bg-primary"
+                    : onDark
+                      ? "w-2 bg-white/45"
+                      : "w-2 bg-foreground/25"
                 }`}
               />
             </button>
@@ -157,7 +172,9 @@ export function TestimonialDeck({ cards, labels }: { cards: ReactNode[]; labels:
           type="button"
           onClick={() => setPlaying((p) => !p)}
           aria-label={playing ? "Pause automatic rotation" : "Play automatic rotation"}
-          className="flex h-8 w-8 items-center justify-center rounded-full border border-border bg-card text-foreground/70"
+          className={`flex h-8 w-8 items-center justify-center rounded-full border ${
+            onDark ? "border-white/40 bg-white/10 text-white" : "border-border bg-card text-foreground/70"
+          }`}
         >
           {playing ? <Pause aria-hidden className="h-3.5 w-3.5" /> : <Play aria-hidden className="h-3.5 w-3.5" />}
         </button>

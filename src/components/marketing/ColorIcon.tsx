@@ -11,7 +11,10 @@ export type IconName =
   | "wrench" | "tools" | "envelope" | "thinking" | "heart" | "bubbles" | "lotus" | "mirror"
   | "clipboard" | "spiral-calendar" | "link" | "paintbrush" | "puzzle" | "trophy";
 
-/** Decorative by default (empty alt); the surrounding text names the item. */
+/** Decorative by default (empty alt); the surrounding text names the item.
+ *  No `sizes` prop on purpose: for a fixed-width image next/image then emits a
+ *  short 1x/2x srcset. With `sizes` it emits all 15 responsive widths (up to
+ *  3840w) per icon, which bloated the HTML and the RSC payload on every page. */
 export function ColorIcon({
   name,
   size = 44,
@@ -27,7 +30,6 @@ export function ColorIcon({
       alt=""
       width={size}
       height={size}
-      sizes={`${size}px`}
       className={`select-none drop-shadow-sm ${className}`}
       draggable={false}
     />

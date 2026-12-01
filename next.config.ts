@@ -1,6 +1,15 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Drop Next's built-in legacy polyfill module from the client bundle: every
+  // browser in package.json "browserslist" (Next 16's own support floor) has
+  // these features natively. See src/lib/no-legacy-polyfills.js.
+  turbopack: {
+    resolveAlias: {
+      "../build/polyfills/polyfill-module": { browser: "./src/lib/no-legacy-polyfills.js" },
+      "next/dist/build/polyfills/polyfill-module": { browser: "./src/lib/no-legacy-polyfills.js" },
+    },
+  },
   // Tree-shake large named-export packages so only used icons/animations ship.
   experimental: {
     optimizePackageImports: ["lucide-react", "framer-motion"],

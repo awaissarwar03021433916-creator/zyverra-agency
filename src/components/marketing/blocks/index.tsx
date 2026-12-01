@@ -23,10 +23,15 @@ export function Section({
   id,
   tone = "plain",
   narrow = false,
+  className = "",
   children,
 }: {
   id?: string;
-  tone?: "plain" | "tint" | "muted";
+  /** Extra classes on the <section> (e.g. outer spacing above a blue band). */
+  className?: string;
+  /** "blue": deep brand-blue band (see .bg-brand-deep in globals.css). Use
+   *  sparingly and never on two adjacent sections. */
+  tone?: "plain" | "tint" | "muted" | "blue";
   narrow?: boolean;
   children: ReactNode;
 }) {
@@ -35,9 +40,13 @@ export function Section({
       ? "border-y border-border bg-gradient-to-b from-primary/[0.05] to-background"
       : tone === "muted"
         ? "border-y border-border bg-secondary/30"
-        : "";
+        : tone === "blue"
+          ? "bg-brand-deep"
+          : "";
+  // cv-auto: Sections always sit below the hero, so the browser can skip their
+  // style/layout/paint until they near the viewport (see globals.css).
   return (
-    <section id={id} className={bg}>
+    <section id={id} className={`cv-auto ${bg} ${className}`}>
       <div className={`mx-auto ${narrow ? "max-w-4xl" : "max-w-6xl"} px-4 py-16 sm:px-6 md:py-20`}>
         {children}
       </div>
@@ -50,22 +59,34 @@ export function SectionHeading({
   title,
   description,
   align = "left",
+  onDark = false,
 }: {
   eyebrow?: string;
   title: string;
   description?: ReactNode;
   align?: "left" | "center";
+  /** On a tone="blue" Section: white title, light-sky eyebrow and description
+   *  (all ≥ 5:1 on the lightest end of the blue gradient). */
+  onDark?: boolean;
 }) {
   return (
     <div className={align === "center" ? "mx-auto max-w-3xl text-center" : "max-w-3xl"}>
       {eyebrow && (
-        <div className="text-xs font-semibold uppercase tracking-widest text-primary">{eyebrow}</div>
+        <div
+          className={`text-xs font-semibold uppercase tracking-widest ${onDark ? "text-sky-200" : "text-primary"}`}
+        >
+          {eyebrow}
+        </div>
       )}
-      <h2 className="mt-3 font-heading text-3xl font-bold tracking-tight text-foreground md:text-4xl">
+      <h2
+        className={`mt-3 font-heading text-3xl font-bold tracking-tight md:text-4xl ${onDark ? "text-white" : "text-foreground"}`}
+      >
         {title}
       </h2>
       {description && (
-        <p className="mt-4 text-base leading-relaxed text-muted-foreground">{description}</p>
+        <p className={`mt-4 text-base leading-relaxed ${onDark ? "text-sky-100" : "text-muted-foreground"}`}>
+          {description}
+        </p>
       )}
     </div>
   );
@@ -402,34 +423,50 @@ export function CtaBand({
   title = "Tell us about your clinic",
   description = "Tell us what your clinic needs and we'll come back with a clear quote, or message us on WhatsApp to talk it through.",
   primaryLabel = "Get a quote",
+  fullBleed = false,
 }: {
   title?: string;
   description?: string;
   primaryLabel?: string;
+  /** Edge-to-edge deep-blue band (same .bg-brand-deep as tone="blue" Sections)
+   *  instead of the rounded card. Used as the homepage's closing section. */
+  fullBleed?: boolean;
 }) {
+  const content = (
+    <div className="relative">
+      <h2 className="mx-auto max-w-2xl font-heading text-2xl font-bold tracking-tight text-white sm:text-3xl md:text-4xl">
+        {title}
+      </h2>
+      <p className="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-white/90 sm:text-base">{description}</p>
+      <div className="mt-8 flex flex-row flex-wrap items-center justify-center gap-2.5 sm:gap-3">
+        <Link
+          href={routes.contact}
+          className="group inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-white px-4 text-sm font-bold text-[#0a4f8c] sm:h-12 sm:px-6 shadow-lg transition-transform duration-200 hover:-translate-y-0.5 focus-visible:outline-white motion-reduce:hover:translate-y-0"
+        >
+          {primaryLabel}
+          <ArrowRight aria-hidden className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" />
+        </Link>
+        <WhatsAppInlineLink location="cta_band">WhatsApp us</WhatsAppInlineLink>
+      </div>
+    </div>
+  );
+
+  if (fullBleed) {
+    return (
+      <section className="cv-auto bg-brand-deep mt-16 text-center">
+        <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24">{content}</div>
+      </section>
+    );
+  }
+
   return (
-    <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-20">
+    <section className="cv-auto mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-20">
       <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#062746] via-[#0a5aa0] to-[#007acc] px-6 py-12 text-center shadow-xl sm:px-12 sm:py-14">
         <div
           aria-hidden
           className="pointer-events-none absolute inset-0 opacity-[0.12] [background-image:linear-gradient(white_1px,transparent_1px),linear-gradient(90deg,white_1px,transparent_1px)] [background-size:42px_42px] [mask-image:radial-gradient(ellipse_60%_70%_at_50%_0%,black,transparent)]"
         />
-        <div className="relative">
-          <h2 className="mx-auto max-w-2xl font-heading text-2xl font-bold tracking-tight text-white sm:text-3xl md:text-4xl">
-            {title}
-          </h2>
-          <p className="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-white/90 sm:text-base">{description}</p>
-          <div className="mt-8 flex flex-row flex-wrap items-center justify-center gap-2.5 sm:gap-3">
-            <Link
-              href={routes.contact}
-              className="group inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-white px-4 text-sm font-bold text-[#0a4f8c] sm:h-12 sm:px-6 shadow-lg transition-transform duration-200 hover:-translate-y-0.5 motion-reduce:hover:translate-y-0"
-            >
-              {primaryLabel}
-              <ArrowRight aria-hidden className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" />
-            </Link>
-            <WhatsAppInlineLink location="cta_band">WhatsApp us</WhatsAppInlineLink>
-          </div>
-        </div>
+        {content}
       </div>
     </section>
   );

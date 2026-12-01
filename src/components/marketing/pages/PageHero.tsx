@@ -1,15 +1,30 @@
-import Image from "next/image";
+import { getImageProps } from "next/image";
+import { preload } from "react-dom";
 import type { ReactNode } from "react";
 
 // Hero shared by every marketing page.
 //
 // Background: /background.jpg (a dark navy digital-wave image) shown faintly
 // under a light white wash, so the hero reads as a soft, light texture with a
-// hint of blue. It is the largest element in the hero, so it is a next/image
-// (not a CSS background): it appears in the initial HTML, is preloaded with
-// high priority and served as AVIF/WebP at a modest quality. The copy itself is fully static on first paint (no entrance animation
-// or opacity:0), which is what keeps LCP fast. Pass `aside` for a two-column
-// hero with a visual on the right.
+// hint of blue. The copy itself is fully static on first paint (no entrance
+// animation or opacity:0), which is what keeps LCP fast. Pass `aside` for a
+// two-column hero with a visual on the right.
+//
+// Art direction (<picture>), both sources in the initial HTML and preloaded:
+// - 640px and up: the photo via the next/image optimizer (AVIF/WebP, q60).
+// - Phones: /hero-bg-mobile.webp (<1 KB), the centre strip of the same photo
+//   (180x360 source px: all object-cover shows on a portrait screen) at
+//   128x256, with the 86% white wash baked in. Chrome sizes LCP candidates by
+//   min(displayed, intrinsic) area, so this 32.8k px texture is always smaller
+//   than the headline (~41.5k px at 412px wide) and the H1, painted at first
+//   paint, becomes the mobile LCP instead of a decorative background. Keep the
+//   intrinsic size this small if the image is ever regenerated. The phone
+//   overlay below is lighter to compensate for the baked-in wash.
+const WIDE_MEDIA = "(min-width: 640px)";
+const MOBILE_BG = "/hero-bg-mobile.webp";
+const {
+  props: { srcSet: wideSrcSet },
+} = getImageProps({ src: "/background.jpg", alt: "", fill: true, sizes: "100vw", quality: 60 });
 export function PageHero({
   eyebrow,
   title,
@@ -29,21 +44,37 @@ export function PageHero({
 }) {
   const split = Boolean(aside);
 
+  // Hoisted into <head> by React; `media` means each device fetches only one.
+  preload(MOBILE_BG, { as: "image", fetchPriority: "high", media: "(max-width: 639.98px)" });
+  if (wideSrcSet) {
+    preload("/background.jpg", {
+      as: "image",
+      fetchPriority: "high",
+      imageSrcSet: wideSrcSet,
+      imageSizes: "100vw",
+      media: WIDE_MEDIA,
+    });
+  }
+
   return (
     <section className="relative isolate overflow-hidden border-b border-border">
       <div className="pointer-events-none absolute inset-0 -z-10" aria-hidden>
-        <Image
-          src="/background.jpg"
-          alt=""
-          fill
-          preload
-          fetchPriority="high"
-          sizes="100vw"
-          quality={60}
-          className="object-cover object-center"
-        />
-        {/* Light wash: keeps the image as a subtle texture and text at full contrast. */}
-        <div className="absolute inset-0 bg-gradient-to-b from-white/[0.86] via-white/[0.9] to-white" />
+        <picture>
+          <source media={WIDE_MEDIA} srcSet={wideSrcSet} sizes="100vw" />
+          <img
+            src={MOBILE_BG}
+            alt=""
+            width={128}
+            height={256}
+            fetchPriority="high"
+            decoding="async"
+            className="absolute inset-0 h-full w-full object-cover object-center"
+          />
+        </picture>
+        {/* Light wash: keeps the image as a subtle texture and text at full contrast.
+            Phones: the wash is already baked into the image, so only the fade
+            to white remains (0.14 x (1 - 0.29) = the same ~90% mid-point). */}
+        <div className="absolute inset-0 bg-gradient-to-b from-white/[0.86] via-white/[0.9] to-white max-sm:from-white/0 max-sm:via-white/[0.29]" />
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_70%_55%_at_50%_0%,rgba(0,122,204,0.10),transparent)]" />
         <div className="absolute inset-0 opacity-50 [background-image:linear-gradient(rgba(15,26,36,0.04)_1px,transparent_1px),linear-gradient(90deg,rgba(15,26,36,0.04)_1px,transparent_1px)] [background-size:46px_46px] [mask-image:radial-gradient(ellipse_75%_60%_at_50%_0%,black,transparent)]" />
       </div>

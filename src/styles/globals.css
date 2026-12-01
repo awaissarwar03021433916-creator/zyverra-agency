@@ -374,6 +374,56 @@
   color: var(--primary-ink);
 }
 
+/* Deep brand-blue band (homepage: Testimonials, "Built to be found", final
+   CTA). One definition so every blue section matches. CSS only: no image, no
+   extra request, no layout shift. Gradient runs from #062746 to #0a5aa0, the
+   same family as the CTA card; white text is ≥ 7:1 and sky-100 ≥ 6:1 even
+   at the lightest end. White cards inside keep their normal dark text. */
+.bg-brand-deep {
+  position: relative;
+  isolation: isolate;
+  color: #fff;
+  background: linear-gradient(160deg, #062746 0%, #0a4f8c 58%, #0a5aa0 100%);
+}
+.bg-brand-deep::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.1;
+  background-image:
+    linear-gradient(#fff 1px, transparent 1px),
+    linear-gradient(90deg, #fff 1px, transparent 1px);
+  background-size: 42px 42px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, #000, transparent);
+}
+/* Focus ring: brand blue disappears on the band, so controls sitting directly
+   on it get white; links inside the white cards keep the blue ring. */
+.bg-brand-deep :where(a, button, [tabindex]):focus-visible:not(.bg-card *) {
+  outline-color: #fff;
+}
+
+/* Below-the-fold sections: skip style, layout and paint until they approach
+   the viewport, which shortens the first render (and so LCP/TBT) on phones.
+   Content stays in the DOM and accessibility tree and is find-in-page
+   searchable. `auto` remembers each section's real height once rendered, so
+   the scrollbar doesn't jump on the way back up. */
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 900px;
+}
+
+/* Cookie banner entrance: transform + opacity only (compositor, no layout
+   shift). Neutralised by the global prefers-reduced-motion rule. */
+@keyframes cookieEnter {
+  from { opacity: 0; transform: translate3d(0, 16px, 0); }
+  to { opacity: 1; transform: none; }
+}
+.cookie-enter {
+  animation: cookieEnter 0.35s ease-out both;
+}
+
 /* Gentle periodic nudge on the chat launcher (replaces a JS animation). */
 @keyframes chatNudge {
   0%, 84%, 100% { transform: translateY(0) scale(1); }

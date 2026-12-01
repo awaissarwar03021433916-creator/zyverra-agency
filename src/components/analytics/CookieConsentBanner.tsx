@@ -16,7 +16,26 @@ export function CookieConsentBanner() {
   const [optOut, setOptOut] = useState(false);
   const optOutId = useId();
 
-  const visible = !consent.decided || reopened;
+  // Client-only, and only once web fonts have loaded. Server-rendering the
+  // banner meant its text reflowed when Inter swapped in; being anchored to
+  // the bottom, its top edge jumped and on phones that one shift alone could
+  // cost ~0.13 CLS. A fixed element that is *inserted* (not moved) is not a
+  // layout shift, and the entrance below is transform/opacity only. This also
+  // stops returning visitors seeing the banner flash before hydration.
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    let cancelled = false;
+    const show = () => {
+      if (!cancelled) setReady(true);
+    };
+    if (document.fonts?.ready) document.fonts.ready.then(show, show);
+    else show();
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  const visible = ready && (!consent.decided || reopened);
 
   useEffect(
     () =>
@@ -47,7 +66,7 @@ export function CookieConsentBanner() {
           aria-modal="false"
           aria-labelledby="cookie-consent-heading"
           aria-describedby="cookie-consent-description"
-          className="fixed inset-x-4 bottom-24 z-[60] sm:inset-x-auto sm:bottom-5 sm:start-5 sm:max-w-md"
+          className="cookie-enter fixed inset-x-4 bottom-24 z-[60] sm:inset-x-auto sm:bottom-5 sm:start-5 sm:max-w-md"
         >
           <div className="rounded-2xl border border-border bg-card/95 p-5 shadow-xl backdrop-blur sm:p-6">
             <div className="flex items-start gap-3.5">
