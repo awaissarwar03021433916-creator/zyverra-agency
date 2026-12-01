@@ -30,6 +30,11 @@ import { websiteMistakesPost } from "./posts/a11-website-mistakes";
 import { facebookAdsCostPost } from "./posts/d3-facebook-ads-cost";
 import { checkAiVisibilityPost } from "./posts/c3-check-ai-visibility";
 import { instagramProfilePost } from "./posts/e4-instagram-profile-checklist";
+import { startAestheticsBusinessPost } from "./posts/g1-start-aesthetics-business-uk";
+import { finishedTrainingPost } from "./posts/g2-finished-aesthetics-training";
+import { aestheticsLicencePost } from "./posts/g3-aesthetics-licence-uk";
+import { costToStartPost } from "./posts/g4-cost-to-start-aesthetics-business";
+import { newPractitionerProblemsPost } from "./posts/g5-new-practitioner-problems";
 
 export type { BlogBlock, BlogPost, BlogCategory } from "./types";
 
@@ -71,6 +76,12 @@ export const blogPosts: BlogPost[] = [
   moreBookingsPost,
   aiChatbotPost,
   leavingNhsPost,
+  // G. Starting an aesthetics business
+  startAestheticsBusinessPost,
+  finishedTrainingPost,
+  aestheticsLicencePost,
+  costToStartPost,
+  newPractitionerProblemsPost,
   // Compliance + software
   advertisingRulesPost,
   ...softwarePosts,
@@ -167,7 +178,7 @@ const RELATED: Record<string, string[]> = {
   "clinic-website-not-getting-bookings": ["get-more-bookings-aesthetics-clinic"],
   "aesthetic-treatment-page-seo": ["local-seo-aesthetic-clinic-90-day-plan"],
   "fresha-treatwell-or-own-website": ["does-aesthetics-clinic-need-ai-chatbot"],
-  "aesthetic-nurse-website-starting-out": ["leaving-nhs-start-aesthetics-business-online"],
+  "aesthetic-nurse-website-starting-out": ["leaving-nhs-start-aesthetics-business-online", "finished-aesthetics-training-what-next"],
   "clinic-website-gdpr-cookies": ["before-and-after-photos-consent-asa"],
   "aesthetic-clinic-website-cost-uk": ["choose-web-designer-clinic-avoid-scams"],
   "google-business-profile-aesthetic-clinic-guide": ["local-seo-aesthetic-clinic-90-day-plan"],
@@ -191,7 +202,13 @@ const RELATED: Record<string, string[]> = {
   "before-and-after-photos-consent-asa": ["botox-advertising-rules-clinic-website", "clinic-website-gdpr-cookies"],
   "get-more-bookings-aesthetics-clinic": ["clinic-website-not-getting-bookings", "aesthetic-clinic-patient-retention"],
   "does-aesthetics-clinic-need-ai-chatbot": ["clinic-enquiry-conversion", "fresha-treatwell-or-own-website"],
-  "leaving-nhs-start-aesthetics-business-online": ["aesthetic-nurse-website-starting-out", "instagram-content-plan-aesthetic-clinic"],
+  "leaving-nhs-start-aesthetics-business-online": ["how-to-start-an-aesthetics-business-uk", "aesthetic-nurse-website-starting-out", "instagram-content-plan-aesthetic-clinic"],
+  // Starting an aesthetics business: each guide links to its siblings
+  "how-to-start-an-aesthetics-business-uk": ["do-you-need-a-licence-for-aesthetics-uk", "cost-to-start-an-aesthetics-business-uk", "finished-aesthetics-training-what-next"],
+  "finished-aesthetics-training-what-next": ["how-to-start-an-aesthetics-business-uk", "aesthetics-business-problems-new-practitioners", "aesthetic-nurse-website-starting-out"],
+  "do-you-need-a-licence-for-aesthetics-uk": ["how-to-start-an-aesthetics-business-uk", "botox-advertising-rules-clinic-website", "cost-to-start-an-aesthetics-business-uk"],
+  "cost-to-start-an-aesthetics-business-uk": ["how-to-start-an-aesthetics-business-uk", "aesthetic-clinic-website-cost-uk", "do-you-need-a-licence-for-aesthetics-uk"],
+  "aesthetics-business-problems-new-practitioners": ["finished-aesthetics-training-what-next", "get-more-bookings-aesthetics-clinic", "do-you-need-a-licence-for-aesthetics-uk"],
 };
 
 export function relatedPosts(post: BlogPost, count = 3): BlogPost[] {

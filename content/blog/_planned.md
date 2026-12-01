@@ -55,6 +55,11 @@ pages exist.
 | facebook-ads-cost-aesthetic-clinic-uk | Facebook ads cost aesthetic clinic |
 | check-ai-assistants-mention-clinic | check AI visibility clinic |
 | instagram-profile-checklist-aesthetic-clinic | Instagram bio aesthetic clinic |
+| how-to-start-an-aesthetics-business-uk | how to start an aesthetics business UK |
+| finished-aesthetics-training-what-next | finished aesthetics training what next |
+| do-you-need-a-licence-for-aesthetics-uk | do you need a licence for aesthetics UK |
+| cost-to-start-an-aesthetics-business-uk | cost to start an aesthetics business UK |
+| aesthetics-business-problems-new-practitioners | problems starting an aesthetics business |
 
 Pages also own keywords: e.g. /work ("aesthetic clinic website examples"),
 /website-for-aesthetic-nurses ("website for aesthetic nurse"),
