@@ -60,6 +60,11 @@ pages exist.
 | do-you-need-a-licence-for-aesthetics-uk | do you need a licence for aesthetics UK |
 | cost-to-start-an-aesthetics-business-uk | cost to start an aesthetics business UK |
 | aesthetics-business-problems-new-practitioners | problems starting an aesthetics business |
+| more-google-reviews-aesthetic-clinic | more Google reviews clinic |
+| what-to-advertise-aesthetics-clinic-asa | what aesthetics clinics can advertise |
+| aesthetic-clinic-marketing-strategy | aesthetic clinic marketing strategy |
+| landing-pages-clinic-ads | clinic ad landing page |
+| bing-perplexity-gemini-clinics | Bing SEO for clinics |
 
 Pages also own keywords: e.g. /work ("aesthetic clinic website examples"),
 /website-for-aesthetic-nurses ("website for aesthetic nurse"),
@@ -71,21 +76,17 @@ aesthetic clinics"), /pricing ("aesthetic clinic website cost UK").
 
 | # | Title | Slug | Main keyword | Outline |
 |---|---|---|---|---|
-| B4 | How to get more Google reviews for your clinic (without breaking the rules) | more-google-reviews-aesthetic-clinic | more Google reviews clinic | When to ask, review links, scripts, replying, what's prohibited (Google contribution policy), handling negative reviews without disclosing health data. |
 | B5 | Technical SEO checklist for clinic websites | technical-seo-checklist-clinic-website | technical SEO clinic website | Indexing, sitemaps, Core Web Vitals, structured data, redirects, duplicate pages, image optimisation. Checklist. |
 
 ## C. AI search
 
 | # | Title | Slug | Main keyword | Outline |
 |---|---|---|---|---|
-| C3 | Bing, Perplexity and Gemini: the forgotten search engines for clinics | bing-perplexity-gemini-clinics | Bing SEO for clinics | How each finds sources; Bing Webmaster Tools + IndexNow; Bing Places; consistency. Comparison table. |
 
 ## D. Paid social and ads
 
 | # | Title | Slug | Main keyword | Outline |
 |---|---|---|---|---|
-| D3 | Landing pages for clinic ads: what converts | landing-pages-clinic-ads | clinic ad landing page | Message match, first screen, proof, FAQs, form vs booking, speed, consent-aware tracking. Annotated example. |
-| D4 | What to advertise (and not) as a UK aesthetics clinic: ASA guide | what-to-advertise-aesthetics-clinic-asa | what aesthetics clinics can advertise | NOTE: must not overlap the existing ASA botox post — focus on the full treatment list (POM vs non-POM), offers, pricing, endorsements, under-18s; link to the botox post for POM detail. |
 
 ## E. Social media
 
@@ -95,7 +96,6 @@ Nothing planned: E3 (before-and-after photos) is published.
 
 | # | Title | Slug | Main keyword | Outline |
 |---|---|---|---|---|
-| F3 | Aesthetic clinic marketing strategy for 2026 (UK) | aesthetic-clinic-marketing-strategy | aesthetic clinic marketing strategy | Foundations → visibility → paid → retention; budget allocation (illustrative); quarterly plan table. |
 | F4 | Common aesthetic clinic marketing mistakes and how to fix them | aesthetic-clinic-marketing-mistakes | clinic marketing mistakes | 12 mistakes with fixes, each linked to the relevant guide. |
 | F5 | Treatment marketing guides (one post each) | e.g. marketing-skin-boosters-clinic | e.g. how to market skin boosters | Skin boosters, polynucleotides, Morpheus8, HydraFacial, microneedling, laser hair removal: audience, treatment page, content ideas, ad angles, compliance notes. |
 

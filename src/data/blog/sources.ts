@@ -101,6 +101,20 @@ export const SRC = {
   nmcPrescribers: s("NMC — Useful information for prescribers", "https://www.nmc.org.uk/standards/standards-for-post-registration/standards-for-prescribers/useful-information-for-prescribers/"),
   rcnAesthetic: s("RCN — Aesthetic practice advice", "https://www.rcn.org.uk/get-help/rcn-advice/aesthetic-practice"),
 
+  // Reviews, ads, landing pages and other search platforms (each URL checked on 1 December 2026)
+  cmaReviews: s("CMA — Reviews: guidance for businesses and agencies", "https://www.gov.uk/government/publications/reviews-and-social-media-endorsements-guidance-for-businesses-and-brands/reviews-guidance-for-businesses-and-agencies"),
+  cmaReviewsCollection: s("GOV.UK — Reviews and social media endorsements: what businesses must know", "https://www.gov.uk/government/collections/reviews-and-social-media-endorsements-what-businesses-and-content-creators-must-know"),
+  googleGetReviews: s("Google Business Profile Help — Get more reviews", "https://support.google.com/business/answer/3474122?hl=en-GB"),
+  asaCosmeticTargeting: s("ASA — New targeting rules for cosmetic interventions advertising (25 May 2022)", "https://www.asa.org.uk/news/new-targeting-rules-for-cosmetic-interventions-advertising-come-into-force-today.html"),
+  asaCosmeticResource: s("ASA — Cosmetic interventions: the rules", "https://www.asa.org.uk/resource/cosmetic-interventions.html"),
+  googleAdsLandingPage: s("Google Ads Help — Landing page experience", "https://support.google.com/google-ads/answer/2404197?hl=en-GB"),
+  appleBusinessConnect: s("Apple Business Connect", "https://businessconnect.apple.com/"),
+  appleBusinessConnectNews: s("Apple — Introducing Apple Business Connect", "https://www.apple.com/uk/newsroom/2023/01/introducing-apple-business-connect/"),
+  bingPlaces: s("Bing Places for Business", "https://www.bingplaces.com/"),
+  openaiBots: s("OpenAI — Overview of OpenAI crawlers", "https://platform.openai.com/docs/bots"),
+  openaiSearchHelp: s("OpenAI Help — ChatGPT search", "https://help.openai.com/en/articles/9237897-chatgpt-search"),
+  perplexityBots: s("Perplexity — Perplexity crawlers", "https://docs.perplexity.ai/guides/bots"),
+
   icoConsent: s("ICO — Consent (UK GDPR lawful basis)", "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/consent/"),
   icoAi: s("ICO — Guidance on AI and data protection", "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/"),
 } as const;

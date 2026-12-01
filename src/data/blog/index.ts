@@ -35,6 +35,11 @@ import { finishedTrainingPost } from "./posts/g2-finished-aesthetics-training";
 import { aestheticsLicencePost } from "./posts/g3-aesthetics-licence-uk";
 import { costToStartPost } from "./posts/g4-cost-to-start-aesthetics-business";
 import { newPractitionerProblemsPost } from "./posts/g5-new-practitioner-problems";
+import { moreGoogleReviewsPost } from "./posts/h1-more-google-reviews";
+import { whatToAdvertisePost } from "./posts/h2-what-to-advertise";
+import { marketingStrategyPost } from "./posts/h3-marketing-strategy";
+import { landingPagesPost } from "./posts/h4-landing-pages";
+import { otherSearchPlatformsPost } from "./posts/h5-bing-apple-perplexity";
 
 export type { BlogBlock, BlogPost, BlogCategory } from "./types";
 
@@ -57,14 +62,18 @@ export const blogPosts: BlogPost[] = [
   gbpGuidePost,
   mapPackPost,
   localSeoPlanPost,
+  moreGoogleReviewsPost,
   // C. AI search
   aiSearchPost,
   aiOverviewsPost,
   checkAiVisibilityPost,
+  otherSearchPlatformsPost,
   // D. Ads
   facebookAdsPlaybookPost,
   googleVsMetaPost,
   facebookAdsCostPost,
+  landingPagesPost,
+  whatToAdvertisePost,
   // E. Social
   instagramPlanPost,
   reelsIdeasPost,
@@ -76,6 +85,7 @@ export const blogPosts: BlogPost[] = [
   moreBookingsPost,
   aiChatbotPost,
   leavingNhsPost,
+  marketingStrategyPost,
   // G. Starting an aesthetics business
   startAestheticsBusinessPost,
   finishedTrainingPost,
@@ -209,6 +219,12 @@ const RELATED: Record<string, string[]> = {
   "do-you-need-a-licence-for-aesthetics-uk": ["how-to-start-an-aesthetics-business-uk", "botox-advertising-rules-clinic-website", "cost-to-start-an-aesthetics-business-uk"],
   "cost-to-start-an-aesthetics-business-uk": ["how-to-start-an-aesthetics-business-uk", "aesthetic-clinic-website-cost-uk", "do-you-need-a-licence-for-aesthetics-uk"],
   "aesthetics-business-problems-new-practitioners": ["finished-aesthetics-training-what-next", "get-more-bookings-aesthetics-clinic", "do-you-need-a-licence-for-aesthetics-uk"],
+  // Reviews, advertising, strategy, landing pages, other search platforms
+  "more-google-reviews-aesthetic-clinic": ["google-business-profile-aesthetic-clinic-guide", "google-map-pack-aesthetic-clinic", "aesthetic-clinic-marketing-strategy"],
+  "what-to-advertise-aesthetics-clinic-asa": ["botox-advertising-rules-clinic-website", "before-and-after-photos-consent-asa", "landing-pages-clinic-ads"],
+  "aesthetic-clinic-marketing-strategy": ["more-google-reviews-aesthetic-clinic", "landing-pages-clinic-ads", "get-more-bookings-aesthetics-clinic"],
+  "landing-pages-clinic-ads": ["what-to-advertise-aesthetics-clinic-asa", "facebook-ads-aesthetic-clinics-uk-playbook", "clinic-enquiry-conversion"],
+  "bing-perplexity-gemini-clinics": ["get-clinic-recommended-by-chatgpt", "check-ai-assistants-mention-clinic", "google-ai-overviews-aesthetic-clinics"],
 };
 
 export function relatedPosts(post: BlogPost, count = 3): BlogPost[] {
